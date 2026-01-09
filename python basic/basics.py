@@ -139,4 +139,50 @@ print(order.format(vessel, price1, price2, price1+price2))
 import calendar
 year=int(input("enter the year:"))
 month=int(input("enter the month:"))
+
 print(calendar.month(year,month))
+
+#even or odd
+
+a =int(input('enter the number:'))
+if(num%2==0):
+    print("the given number you entered is even")
+else:
+    print("the given number you entered is odd")
+
+#biggest number among 3
+
+g =int(input('enter the number1:'))
+h =int(input('enter the number2:'))
+i =int(input('enter the number3:'))
+
+if(g>h and g>i):
+    print("g is greater among three number")
+if(h>g and h>i):
+    print("h is greater among three number")
+if(i>g and i>h):
+    print("i is greater among three number")
+
+#eligible for voting or not
+v =int(input('enter your age:'))
+if(v>=18):
+    print("You are eligible")
+else:
+    print("You are not eligible")
+
+#guess the number
+f =int(input('Guess a number:'))
+if(f>15 and f<20) :
+    print("Your guess is correct")
+else:
+    print("Your guess is incorrect")
+
+#pass or fail based on regno
+regno=int(input("Enter your register no:"))
+if regno in [2,20,50,49,37]:
+    print("pass")
+else:
+    print("fail")
+
+
+
